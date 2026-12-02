@@ -1,0 +1,10 @@
+schema_version: "1"
+id: 01M8W3Y3KJX5D6NPW46D45PY1X
+objective: "Beta changes a file of beta"
+lane: standard
+affected_surfaces:
+  - "services/beta/README.md"
+  - ".ingol/work-items/01M8W3Y3KJX5D6NPW46D45PY1X/**"
+acceptance:
+  - id: AC01
+    description: "The change does what the title says and the project's automatic checks pass."
