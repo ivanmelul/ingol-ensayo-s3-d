@@ -1,0 +1,15 @@
+schema_version: "2"
+project_id: ingol
+supported_schema_range: "1-2"
+approval_profile: bootstrap-controlled
+backend: local-git
+enforcement: advisory
+protected_branch: main
+platform_evidence:
+  windows_arm64: pending
+  macos: pending
+opaque_project_binding: "6a8afde660f219ca4c2265398a0e55ea8fc4d0ed9066f1f7e393342257553c87"
+install_profile: minimal
+staleness_policy:
+  threshold: "168h"
+adapter_compatibility: []
